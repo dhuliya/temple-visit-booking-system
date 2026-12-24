@@ -1,6 +1,9 @@
 # temple-visit-booking-system
 An intent based temple visit booking system which considers intent into space and time horizon for reservation against intent waiting list. 
 
+****************** You are most welcome for your contribution ******************
+
+
 --- duplicating text from ideation.md file here ---
 
 ## ideas
